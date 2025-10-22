@@ -14,14 +14,14 @@ const AgentDemos = () => {
       icon: MessageSquare,
       title: "Chatbot Agent",
       description: "Embeddable chat widget for any website that handles FAQs, product queries, and lead collection.",
-      videoUrl: null,
+      videoUrl: "chatbot-demo",
       color: "from-purple-500/20 to-pink-500/20"
     },
     {
       icon: Phone,
       title: "Voice Agent",
       description: "Multilingual AI voice bot that can talk with customers in Hindi, English, Marathi, and Gujarati.",
-      videoUrl: null,
+      videoUrl: "/videos/Voice_Agent.mp4",
       color: "from-green-500/20 to-teal-500/20"
     }
   ];
@@ -53,7 +53,20 @@ const AgentDemos = () => {
                 <p className="text-muted-foreground text-center text-sm">{agent.description}</p>
               </div>
               
-              {agent.videoUrl ? (
+              {agent.videoUrl === "chatbot-demo" ? (
+                <div className="relative aspect-video bg-secondary/20 flex items-center justify-center">
+                  <div className="text-center p-6">
+                    <p className="text-muted-foreground mb-4">To review the chatbot, you can talk to Ask ReplyGenie</p>
+                    <Button 
+                      variant="outline"
+                      onClick={() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' })}
+                      className="border-primary/50"
+                    >
+                      Try Chatbot
+                    </Button>
+                  </div>
+                </div>
+              ) : agent.videoUrl ? (
                 <div className="relative aspect-video bg-secondary/20">
                   <video 
                     className="w-full h-full object-cover"

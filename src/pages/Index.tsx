@@ -7,6 +7,7 @@ import WhyChoose from '@/components/WhyChoose';
 import Pricing from '@/components/Pricing';
 import FAQ from '@/components/FAQ';
 import Contact from '@/components/Contact';
+import Chatbot from '@/components/Chatbot';
 
 const Index = () => {
   const navigate = useNavigate();
@@ -39,6 +40,8 @@ const Index = () => {
           © 2025 ReplyGenie. All rights reserved. Built with AI for AI.
         </p>
       </footer>
+
+      <Chatbot />
     </div>
   );
 };
